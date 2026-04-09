@@ -1,0 +1,1 @@
+/home/debesh/general/parti/physics/target/wasm32-unknown-unknown/release/parti_physics.wasm: /home/debesh/general/parti/physics/src/forces.rs /home/debesh/general/parti/physics/src/lib.rs /home/debesh/general/parti/physics/src/simulation.rs /home/debesh/general/parti/physics/src/spatial_hash.rs
